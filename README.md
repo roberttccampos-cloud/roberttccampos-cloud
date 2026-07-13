@@ -1,35 +1,67 @@
-# Olá, eu sou **Robert Torres** 👋
+# Olá, eu sou **@SEU_USUARIO** 👋
 
-## 💼 Sobre mim
+## 🚀 Sobre mim
 
-Sou formado em **Gestão de TI** e **Infraestrutura de Redes**, com mais de **20 anos de experiência no mercado de tecnologia**.
+🎓 Formado em **Gestão de TI** e **Infraestrutura de Redes**.
 
-Ao longo da minha carreira, atuei como consultor de TI, ajudando empresas a planejarem, implementarem e evoluírem suas infraestruturas tecnológicas, sempre buscando soluções alinhadas aos objetivos de negócio de cada organização.
+💼 Atuo há **20 anos no mercado de tecnologia** como consultor, ajudando empresas a adotarem soluções e arquiteturas de TI alinhadas aos seus objetivos de negócio.
 
-## 🚀 Experiência
-
-- 🎓 Formação em Gestão de TI e Infraestrutura de Redes.
-- 💻 Mais de 20 anos de atuação em tecnologia.
-- 🤝 Consultoria especializada em infraestrutura, redes e soluções corporativas.
-- 🏢 Forte atuação junto à **TrinityTI** no mercado carioca.
-- 📈 Participação no atendimento e suporte tecnológico a **mais de 1.500 empresas**.
-
-## 🎯 Objetivo
-
-Compartilhar conhecimento, desenvolver soluções eficientes e contribuir para projetos que utilizem boas práticas de infraestrutura, automação, cloud, segurança e transformação digital.
-
-## 🛠️ Tecnologias e Áreas de Atuação
-
-- Infraestrutura de TI
-- Redes de Computadores
-- Virtualização
-- Cloud Computing
-- Segurança da Informação
-- Servidores Windows e Linux
-- Microsoft 365
-- Backup e Continuidade de Negócios
-- Consultoria em TI
+🤝 Tenho forte atuação junto à **TrinityTI** no mercado carioca, contribuindo para a transformação tecnológica de **mais de 1.500 empresas**.
 
 ---
 
-> "A tecnologia deve impulsionar o negócio, simplificar processos e gerar valor para as pessoas."
+## 💻 Tecnologias e Ferramentas
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+
+</p>
+
+---
+
+## 🎯 Áreas de Atuação
+
+- ☁️ Cloud Computing
+- 🌐 Infraestrutura de Redes
+- 🖥️ Administração de Servidores
+- 🔐 Segurança da Informação
+- 🗄️ Virtualização
+- 💾 Backup e Recuperação de Desastres
+- 🏢 Consultoria em TI
+- ⚙️ Automação de Processos
+- 📊 Análise de Dados com Python
+
+---
+
+## 📈 Experiência
+
+- ✅ Mais de **20 anos** em Tecnologia da Informação.
+- ✅ Consultoria estratégica para empresas de diversos segmentos.
+- ✅ Participação em projetos de infraestrutura, segurança e modernização de ambientes corporativos.
+- ✅ Atuação junto à **TrinityTI**, atendendo mais de **1.500 empresas** no mercado carioca.
+
+---
+
+## 📚 Atualmente
+
+- 🐍 Desenvolvendo projetos com **Python**
+- 📒 Explorando dados com **Jupyter Notebook**
+- 💙 Utilizando **Visual Studio Code** como principal ambiente de desenvolvimento
+- 🚀 Compartilhando conhecimento e criando soluções para automação e infraestrutura.
+
+---
+
+### 📫 Contato
+
+Seja bem-vindo ao meu perfil! Fique à vontade para explorar meus projetos e acompanhar minha jornada na tecnologia.
+
+---
+
+<p align="center">
+  <i>"A tecnologia é uma ferramenta para transformar negócios e conectar pessoas."</i>
+</p>
